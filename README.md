@@ -155,3 +155,5 @@ MIT: see [LICENSE](LICENSE). Market prices come from Yahoo Finance and are not r
 - Juan Pablo Braña, CAETI, Universidad Abierta Interamericana
 - Alejandro Fernández, LIFIA, Universidad Nacional de La Plata
 - Alejandra M. J. Litterio, CAETI, Universidad Abierta Interamericana
+
+The repository is published in the GitHub organization of [I-314](https://i-314.com), where J. P. Braña leads quantum computing research; more open work at [i-314.com/open-source](https://i-314.com/open-source.html).
