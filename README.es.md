@@ -50,7 +50,7 @@ sequenceDiagram
     Note over E: volatilidad contra el mercado,<br/>Markowitz y un control clásico
 ```
 
-Lo que distingue al método: **los ángulos salen de una fórmula y no de un optimizador**. Por eso alcanza con una sola ejecución del circuito, y un qubit por activo permite llegar a 110 activos en un procesador actual. El notebook también muestra por qué el circuito no arranca con compuertas Hadamard: con ellas la lectura se pliega y dos riesgos distintos dan el mismo resultado.
+Lo que distingue al método: **los ángulos salen de una fórmula y no de un optimizador**. Por eso alcanza con una sola ejecución del circuito, y un qubit por activo permite llegar a 110 activos en un procesador actual. El notebook también muestra por qué el circuito no arranca con compuertas Hadamard: con ellas la lectura se pliega y dos riesgos distintos dan el mismo resultado (la historia completa: [El bug silencioso de Hadamard](https://i-314.com/article-quantum-hadamard-es.html)).
 
 ## Resultados en hardware real
 
