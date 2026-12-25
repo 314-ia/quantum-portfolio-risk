@@ -50,7 +50,7 @@ sequenceDiagram
     Note over E: volatility against the market,<br/>Markowitz and a classical control
 ```
 
-What sets the method apart: **the angles come from a formula, not from an optimizer**. That is why a single execution of the circuit is enough, and one qubit per asset makes it possible to reach 110 assets on a current processor. The notebook also shows why the circuit does not start with Hadamard gates: with them the readout folds, and two different risks give the same result.
+What sets the method apart: **the angles come from a formula, not from an optimizer**. That is why a single execution of the circuit is enough, and one qubit per asset makes it possible to reach 110 assets on a current processor. The notebook also shows why the circuit does not start with Hadamard gates: with them the readout folds, and two different risks give the same result (the full story: [The silent Quantum-Hadamard bug](https://i-314.com/article-quantum-hadamard-en.html)).
 
 ## Results on real hardware
 
